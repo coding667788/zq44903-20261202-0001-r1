@@ -1,0 +1,15 @@
+{
+  "title": "A 共享检查（无共因）：装备故障同时影响 g1 与 g2 两处",
+  "factors": [],
+  "checks": [
+    {"id": "b1", "p_fail": "1/2"},
+    {"id": "b2", "p_fail": "1/2"},
+    {"id": "b3", "p_fail": "1/3"}
+  ],
+  "nodes": [
+    {"id": "g1", "op": "OR", "inputs": ["b1", "b2"]},
+    {"id": "g2", "op": "AND", "inputs": ["g1", "b1"]},
+    {"id": "root", "op": "AND", "inputs": ["g2", "b3"]}
+  ],
+  "root": "root"
+}

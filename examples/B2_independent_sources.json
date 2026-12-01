@@ -1,0 +1,12 @@
+{
+  "title": "B2 独立来源对照：两个不同 id 的检查，边缘概率与 B 相同但相互独立",
+  "factors": [],
+  "checks": [
+    {"id": "b1", "p_fail": "1/2"},
+    {"id": "b2", "p_fail": "1/2"}
+  ],
+  "nodes": [
+    {"id": "root", "op": "OR", "inputs": ["b1", "b2"]}
+  ],
+  "root": "root"
+}
